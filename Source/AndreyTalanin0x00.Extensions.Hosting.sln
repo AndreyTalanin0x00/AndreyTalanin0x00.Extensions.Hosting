@@ -2,13 +2,59 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1. Packages", "1. Packages", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndreyTalanin0x00.Extensions.Hosting", "AndreyTalanin0x00.Extensions.Hosting\AndreyTalanin0x00.Extensions.Hosting.csproj", "{2129294D-DD13-4960-889B-EBB206E3CDD8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndreyTalanin0x00.Extensions.Hosting.Abstractions", "AndreyTalanin0x00.Extensions.Hosting.Abstractions\AndreyTalanin0x00.Extensions.Hosting.Abstractions.csproj", "{682D3910-7981-455B-83D3-1B6332043F48}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2. Class Libraries", "2. Class Libraries", "{72E420F3-4315-4E8C-9B8F-D6DD3E21EC54}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3. Test Libraries", "3. Test Libraries", "{F07E1F19-DCB0-401F-9649-A04BA86E5406}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.1. Package Tests", "3.1. Package Tests", "{20F47762-0D3E-4AAD-8C78-E55C04BE18F6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndreyTalanin0x00.Extensions.Hosting.UnitTests", "Tests\AndreyTalanin0x00.Extensions.Hosting.UnitTests\AndreyTalanin0x00.Extensions.Hosting.UnitTests.csproj", "{32D4CED5-09EF-6A1C-7B48-1C4A3BFA2C5A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.2. Class Library Tests", "3.2. Class Library Tests", "{EDDBC46A-6F97-4F9F-89CF-A22FE3D18039}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4. Solution Items", "4. Solution Items", "{5CBFD527-128C-4F01-8DA9-47DB1F18155C}"
+	ProjectSection(SolutionItems) = preProject
+		..\.editorconfig = ..\.editorconfig
+		..\.gitattributes = ..\.gitattributes
+		..\.gitignore = ..\.gitignore
+		..\LICENSE.md = ..\LICENSE.md
+		..\README.md = ..\README.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2129294D-DD13-4960-889B-EBB206E3CDD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2129294D-DD13-4960-889B-EBB206E3CDD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2129294D-DD13-4960-889B-EBB206E3CDD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2129294D-DD13-4960-889B-EBB206E3CDD8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{682D3910-7981-455B-83D3-1B6332043F48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{682D3910-7981-455B-83D3-1B6332043F48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{682D3910-7981-455B-83D3-1B6332043F48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{682D3910-7981-455B-83D3-1B6332043F48}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32D4CED5-09EF-6A1C-7B48-1C4A3BFA2C5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32D4CED5-09EF-6A1C-7B48-1C4A3BFA2C5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32D4CED5-09EF-6A1C-7B48-1C4A3BFA2C5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32D4CED5-09EF-6A1C-7B48-1C4A3BFA2C5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2129294D-DD13-4960-889B-EBB206E3CDD8} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{682D3910-7981-455B-83D3-1B6332043F48} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{20F47762-0D3E-4AAD-8C78-E55C04BE18F6} = {F07E1F19-DCB0-401F-9649-A04BA86E5406}
+		{32D4CED5-09EF-6A1C-7B48-1C4A3BFA2C5A} = {20F47762-0D3E-4AAD-8C78-E55C04BE18F6}
+		{EDDBC46A-6F97-4F9F-89CF-A22FE3D18039} = {F07E1F19-DCB0-401F-9649-A04BA86E5406}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {BFE069B2-E010-4252-B072-82CDBEC22591}
